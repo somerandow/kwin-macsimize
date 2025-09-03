@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Name": "MACsimize",
+        "Description": "Automatically move maximized window to a new virtual desktop.",
+        "Icon": "preferences-system-windows-script-test",
+        
+        "Authors": [
+            {
+                "Email": "wojoinc@pm.me",
+                "Name": "Thomas Randowski"
+            }
+        ],
+        "Id": "macsimize",
+        "Version": "1.1",
+        "License": "MIT",
+        "Website": "https://github.com/somerandow/kwin-macsimize"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script"
+}
